@@ -6,7 +6,20 @@ Built for students learning a new language or their first data structures. The g
 
 > Using AI shouldn't mean handing your thinking over to it. The mentor makes you think at least as much as you code.
 
-## What it does
+![A student asks the mentor to write the fix. It declines, asks a question instead, then the panda walks to the buggy line and the student fixes it](docs/assets/mentor-demo.gif)
+
+*An animated walkthrough of a typical exchange, using the extension's own panda sprites. Drawn to show the flow, not a screen recording.*
+
+**In 30 seconds**
+
+- **It won't write your code.** Requests like "just write it for me" are caught by plain code before they reach the model, and any reply with more than 3 lines of code is hidden.
+- **It points at the line.** After a review, hint or error explanation, a pixel panda walks to each spot worth a look and asks one question.
+- **Help comes in steps.** Hints go nudge, then concept, then plan, and each step unlocks only after you change your code or say what you tried.
+- **It shows you around new code.** The repo tour maps any project and walks it file by file, offline and with no AI.
+- **It teaches from zero.** 29 built-in Python and problem-solving lessons with runnable examples and self-checking exercises.
+- **Works with Claude or free local models** through Ollama. Same guardrails either way.
+
+## Everything it does
 
 A panda lives in your code editor, and the sidebar is just a conversation.
 
